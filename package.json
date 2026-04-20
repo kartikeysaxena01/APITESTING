@@ -2,12 +2,12 @@
   "name": "task-api",
   "version": "1.0.0",
   "description": "Task Management API with Jest & Supertest",
-  "main": "src/app.js",
+  "main": "app.js",
   "type": "commonjs",
   "author": "Kartikey Saxena",
   "license": "ISC",
   "scripts": {
-    "start": "node src/app.js",
+    "start": "node task-api/src/app.js",
     "test": "jest",
     "coverage": "jest --coverage"
   },
